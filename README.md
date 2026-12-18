@@ -88,15 +88,20 @@ Everything else — offline downloads, local files, casting, Android Auto and mo
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/download-dark.svg"><img src="docs/icons/download-light.svg" width="38" height="38" align="absmiddle" alt=""></picture> Download & install
 
-| Platform | Get it |
-|---|---|
-| **Android** | The APK from the [latest release](https://github.com/techashutosh03/Obsidian/releases/latest). Android 8.0+; `arm64-v8a` fits most phones, `universal` runs on anything. |
-| **Android TV** | The TV APK from the [releases](https://github.com/techashutosh03/Obsidian/releases), sign in by scanning a code with your phone. [Guide](docs/install.md#android-tv) |
-| **Windows · macOS · Linux** | Desktop builds, attached to the [latest release](https://github.com/techashutosh03/Obsidian/releases/latest). |
-| **Web** | The [web player](https://techashutosh03.github.io/Obsidian/player/), with a small companion extension. [Guide](docs/install.md#web-player-preview) |
-| **iOS** (early build) | Through SideStore or AltStore, with your own Apple ID. [Steps](docs/install.md#iphone-and-ipad) |
+One-click direct downloads from [GitHub Releases](https://github.com/techashutosh03/Obsidian/releases/latest) (`v1.2.0`):
 
-Every release publishes SHA-256 checksums. The app checks for updates daily and lets you know when a new version is ready.
+| Platform | Direct download | Notes |
+|---|---|---|
+| **Android** | [arm64-v8a APK](https://github.com/techashutosh03/Obsidian/releases/latest/download/OBSIDIAN-v1.2.0-arm64-v8a.apk) · [Universal APK](https://github.com/techashutosh03/Obsidian/releases/latest/download/OBSIDIAN-v1.2.0-universal.apk) · [armeabi-v7a](https://github.com/techashutosh03/Obsidian/releases/latest/download/OBSIDIAN-v1.2.0-armeabi-v7a.apk) · [x86_64](https://github.com/techashutosh03/Obsidian/releases/latest/download/OBSIDIAN-v1.2.0-x86_64.apk) | Android 8.0+; `arm64-v8a` fits most phones, `universal` runs on anything |
+| **Android TV** | [TV APK](https://github.com/techashutosh03/Obsidian/releases/latest/download/OBSIDIAN-TV-v1.2.0.apk) | Sign in by scanning a code with your phone · [Guide](docs/install.md#android-tv) |
+| **Wear OS** | [Wear APK](https://github.com/techashutosh03/Obsidian/releases/latest/download/OBSIDIAN-Wear-v1.2.0.apk) | Wear OS 3 and newer |
+| **Windows** | [Windows x64 (.exe)](https://github.com/techashutosh03/Obsidian/releases/latest/download/OBSIDIAN-1.2.0-win-x64.exe) · [Windows ARM64 (.exe)](https://github.com/techashutosh03/Obsidian/releases/latest/download/OBSIDIAN-1.2.0-win-arm64.exe) | Installer for Windows 10/11 |
+| **macOS** | [Apple Silicon (.dmg)](https://github.com/techashutosh03/Obsidian/releases/latest/download/OBSIDIAN-1.2.0-mac-arm64.dmg) · [Intel (.dmg)](https://github.com/techashutosh03/Obsidian/releases/latest/download/OBSIDIAN-1.2.0-mac-x64.dmg) | Universal desktop build |
+| **Linux** | [AppImage (x86_64)](https://github.com/techashutosh03/Obsidian/releases/latest/download/OBSIDIAN-1.2.0-linux-x86_64.AppImage) | Portable Linux desktop package (see [all releases](https://github.com/techashutosh03/Obsidian/releases/latest) for `.deb` / `.rpm`) |
+| **iOS** *(early build)* | [OBSIDIAN-iOS.ipa](https://github.com/techashutosh03/Obsidian/releases/download/ios/OBSIDIAN-iOS.ipa) | Sideload via SideStore, AltStore, or Sideloadly · [Guide](docs/install.md#iphone-and-ipad) |
+| **Web** | [Open Web Player](https://techashutosh03.github.io/Obsidian/player/) | Runs in browser with companion extension · [Guide](docs/install.md#web-player-preview) |
+
+Every release publishes [SHA-256 checksums](https://github.com/techashutosh03/Obsidian/releases/latest/download/SHA256SUMS.txt) and you can always browse all files on the [latest release page](https://github.com/techashutosh03/Obsidian/releases/latest). The app checks for updates daily and lets you know when a new version is ready.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/extension-dark.svg"><img src="docs/icons/extension-light.svg" width="38" height="38" align="absmiddle" alt=""></picture> Addons
 
